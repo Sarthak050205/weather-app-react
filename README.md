@@ -1,16 +1,64 @@
-# React + Vite
+# 🌦️ Weather App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic Weather Application built using **React** that fetches real-time weather data using the **OpenWeatherMap API**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔗 Live Demo
+https://weather-app-react-virid-three.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
+- Search weather by city name
+- Displays temperature, humidity, and wind speed
+- Real-time data using API integration
+- Error handling for invalid city names
+- Loading state during API calls
+- Clean and responsive UI
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- React (Vite)
+- JavaScript (ES6+)
+- HTML5 & CSS3
+- OpenWeatherMap API
+
+---
+
+## 📂 Project Structure
+
+src/
+├── components/
+│ ├── GetWeather.js
+│
+├── App.jsx
+├── main.jsx
+
+
+---
+
+## 🧠 Key Concepts Used
+- API integration in React
+- Asynchronous JavaScript (fetch, async/await)
+- State management with hooks
+- Error handling and loading states
+- Component-based architecture
+
+---
+
+## 📚 What I Learned
+- Fetching and handling real-time API data
+- Managing application state effectively
+- Improving user experience with loading and error states
+- Structuring React applications properly
+
+---
+
+## ⚙️ Installation & Setup
+```bash
+git clone https://github.com/Sarthak050205/weather-app-react.git
+cd weather-app-react
+npm install
+npm run dev
