@@ -1,0 +1,65 @@
+/* Center the app */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.weather-container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.weather-container h1 {
+  margin-bottom: 20px;
+}
+
+/* Input */
+.weather-container input {
+  width: 70%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Button */
+.weather-container button {
+  padding: 8px 14px;
+  margin-left: 6px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4facfe;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.weather-Call{
+  color: black;
+}
+.weather-container button:hover {
+  background-color: #2e8df7;
+}
+
+/* Weather info */
+.weather-info {
+  margin-top: 20px;
+}
+
+.weather-info h2 {
+  margin-bottom: 10px;
+}
+
+.weather-info p {
+  margin: 4px 0;
+}
