@@ -27,7 +27,7 @@ function useWeather(city) {
             setWeather(data);
           } else {
             setWeather(null);
-            setError("City not found");
+            setError(`City "${city}" does not exist`);
           }
         }
       } catch {

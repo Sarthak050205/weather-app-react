@@ -8,29 +8,55 @@ function App() {
 
   const { weather, loading, error } = useWeather(searchCity);
 
+  const handleSearch = () => {
+    if (!city.trim()) return;
+    setSearchCity(city.trim());
+    setCity(""); // clear input
+  };
+
   return (
     <div className="weather-container">
       <h1>Weather App</h1>
 
-      <input
-        type="text"
-        placeholder="Enter City"
-        value={city}
-        onChange={(e) => setCity(e.target.value)}
-      />
+      <div className="search-box">
+        <input
+          type="text"
+          placeholder="Enter City"
+          value={city}
+          onChange={(e) => setCity(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") {
+              handleSearch();
+            }
+          }}
+        />
 
-      <button onClick={() => setSearchCity(city)}>Search</button>
+        <button onClick={handleSearch}>Search</button>
+      </div>
 
+      {/* Default message */}
+      {!weather && !loading && !error && (
+        <p>🔍 Search for a city to see weather</p>
+      )}
+
+      {/* Loading */}
       {loading && <p>Loading...</p>}
 
-      {error && <p>{error}</p>}
+      {/* Error */}
+      {error && (
+        <p style={{ color: "red", fontWeight: "bold" }}>
+          {error}
+        </p>
+      )}
 
+      {/* Weather Data */}
       {weather && (
         <div className="weather-Call">
-          <h2>{weather.name}</h2>
-          <p>Temp: {weather.main.temp} °C</p>
-          <p>Humidity: {weather.main.humidity}%</p>
-          <p>Wind: {weather.wind.speed} km/h</p>
+          <h2>{weather.name.toUpperCase()}</h2>
+          <p>🌡️ {weather.main.temp} °C</p>
+          <p>💧 Humidity: {weather.main.humidity}%</p>
+          <p>💨 Wind: {weather.wind.speed} km/h</p>
+          <p>☁️ {weather.weather[0].main}</p>
         </div>
       )}
     </div>

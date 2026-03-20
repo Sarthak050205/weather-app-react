@@ -1,65 +1,89 @@
-/* Center the app */
+/* Reset */
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: linear-gradient(135deg, #4facfe, #00f2fe);
-  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  color: white;
+
   display: flex;
   justify-content: center;
   align-items: center;
+  min-height: 100vh;
 }
 
-/* Main container */
+/* Main Container */
 .weather-container {
-  background: white;
-  padding: 30px;
-  border-radius: 15px;
-  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
   text-align: center;
-  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
 }
 
-/* Title */
 .weather-container h1 {
   margin-bottom: 20px;
+  font-size: 32px;
 }
 
-/* Input */
-.weather-container input {
-  width: 70%;
-  padding: 8px;
-  border-radius: 6px;
-  border: 1px solid #ccc;
+/* Search Box */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  width: 250px;
+  font-size: 16px;
   outline: none;
 }
 
-/* Button */
-.weather-container button {
-  padding: 8px 14px;
-  margin-left: 6px;
+.search-box button {
+  padding: 12px 18px;
+  border-radius: 8px;
   border: none;
-  border-radius: 6px;
-  background-color: #4facfe;
+  background: #3b82f6;
   color: white;
   cursor: pointer;
   transition: 0.3s;
 }
-.weather-Call{
-  color: black;
-}
-.weather-container button:hover {
-  background-color: #2e8df7;
+
+.search-box button:hover {
+  background: #2563eb;
 }
 
-/* Weather info */
-.weather-info {
-  margin-top: 20px;
+/* Weather Card */
+.weather-Call {
+  background: #1e293b;
+  padding: 25px 35px;
+  border-radius: 15px;
+  text-align: center;
+  min-width: 280px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  margin: auto;
 }
 
-.weather-info h2 {
-  margin-bottom: 10px;
+.weather-Call h2 {
+  margin-bottom: 15px;
 }
 
-.weather-info p {
-  margin: 4px 0;
+.weather-Call p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+/* Loading & Error */
+p {
+  margin-top: 10px;
+}
+
+p[style] {
+  color: red;
+  font-weight: bold;
 }
